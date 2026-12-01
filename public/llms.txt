@@ -1,5 +1,5 @@
 # Dependency UNSAT Core Wire
-> Last Sync: 2026-11-30T13:44:47.127471+00:00 UTC
+> Last Sync: 2026-12-01T21:10:19.395890+00:00 UTC
 > Optimization: Deterministic Minimal Unsatisfiable Subsets (MUS) and remediations for dependency resolution conflicts.
 > Eliminates 20,000 to 100,000 tokens of resolver logs and changelogs per failure.
 
@@ -9,11 +9,11 @@
   - `botocore==1.34.0` requires `urllib3<1.27,>=1.25.4`
   - `modern-stack==1.0.0` requires `urllib3>=2.0.0`
 - **Candidate Remediations**:
+  - Move `botocore`: `1.34.0` -> `1.44.17` (Cost: 1)
+  - Move `botocore`: `1.34.0` -> `1.44.16` (Cost: 1)
   - Move `botocore`: `1.34.0` -> `1.44.15` (Cost: 1)
   - Move `botocore`: `1.34.0` -> `1.44.14` (Cost: 1)
   - Move `botocore`: `1.34.0` -> `1.44.13` (Cost: 1)
-  - Move `botocore`: `1.34.0` -> `1.44.12` (Cost: 1)
-  - Move `botocore`: `1.34.0` -> `1.44.11` (Cost: 1)
 ### Target Conflict: `pydantic` (`d331191bdd353d74`)
 - **Minimal Contradiction Core**:
   - `fastapi==0.95.0` requires `pydantic<2.0.0,>=1.7.4`
