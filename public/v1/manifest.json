@@ -1,7 +1,7 @@
 {
   "wire": "dependency-unsat-core-wire",
   "schema_version": "1.0.0",
-  "generated_at": "2026-12-03T02:22:51.249002+00:00",
+  "generated_at": "2026-12-04T04:20:47.693838+00:00",
   "source_cursor": "pypi-top-tier",
   "freshness_slo_seconds": 3600,
   "artifacts": [

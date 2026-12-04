@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "generated_at_utc": "2026-12-03T02:22:51.249002+00:00",
+  "date": "2026-12-04",
+  "generated_at_utc": "2026-12-04T04:20:47.693838+00:00",
   "conflicts_emitted_count": 2,
   "proofs": [
     {
@@ -75,6 +75,13 @@
         {
           "change_package": "fastapi",
           "from_version": "0.95.0",
+          "to_version": "0.165.1",
+          "cost": 1,
+          "strategy": "version_shift"
+        },
+        {
+          "change_package": "fastapi",
+          "from_version": "0.95.0",
           "to_version": "0.165.0",
           "cost": 1,
           "strategy": "version_shift"
@@ -101,16 +108,9 @@
           "strategy": "version_shift"
         },
         {
-          "change_package": "fastapi",
-          "from_version": "0.95.0",
-          "to_version": "0.163.0",
-          "cost": 1,
-          "strategy": "version_shift"
-        },
-        {
           "change_package": "langchain-core",
           "from_version": "0.3.0",
-          "to_version": "1.8.5",
+          "to_version": "1.9.0",
           "cost": 2,
           "strategy": "version_shift"
         }
