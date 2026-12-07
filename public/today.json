@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "generated_at_utc": "2026-12-06T11:58:02.589154+00:00",
+  "date": "2026-12-07",
+  "generated_at_utc": "2026-12-07T13:31:58.157582+00:00",
   "conflicts_emitted_count": 2,
   "proofs": [
     {
@@ -110,7 +110,7 @@
         {
           "change_package": "langchain-core",
           "from_version": "0.3.0",
-          "to_version": "1.9.1",
+          "to_version": "1.9.2",
           "cost": 2,
           "strategy": "version_shift"
         }

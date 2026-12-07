@@ -1,5 +1,5 @@
 # Dependency UNSAT Core Wire
-> Last Sync: 2026-12-06T11:58:02.589154+00:00 UTC
+> Last Sync: 2026-12-07T13:31:58.157582+00:00 UTC
 > Optimization: Deterministic Minimal Unsatisfiable Subsets (MUS) and remediations for dependency resolution conflicts.
 > Eliminates 20,000 to 100,000 tokens of resolver logs and changelogs per failure.
 
@@ -24,4 +24,4 @@
   - Move `fastapi`: `0.95.0` -> `0.165.0` (Cost: 1)
   - Move `fastapi`: `0.95.0` -> `0.164.0` (Cost: 1)
   - Move `fastapi`: `0.95.0` -> `0.163.2` (Cost: 1)
-  - Move `langchain-core`: `0.3.0` -> `1.9.1` (Cost: 2)
+  - Move `langchain-core`: `0.3.0` -> `1.9.2` (Cost: 2)
