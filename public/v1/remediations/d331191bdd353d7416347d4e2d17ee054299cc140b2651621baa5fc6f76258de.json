@@ -5,6 +5,13 @@
     {
       "change_package": "fastapi",
       "from_version": "0.95.0",
+      "to_version": "0.166.0",
+      "cost": 1,
+      "strategy": "version_shift"
+    },
+    {
+      "change_package": "fastapi",
+      "from_version": "0.95.0",
       "to_version": "0.165.2",
       "cost": 1,
       "strategy": "version_shift"
@@ -27,13 +34,6 @@
       "change_package": "fastapi",
       "from_version": "0.95.0",
       "to_version": "0.164.0",
-      "cost": 1,
-      "strategy": "version_shift"
-    },
-    {
-      "change_package": "fastapi",
-      "from_version": "0.95.0",
-      "to_version": "0.163.2",
       "cost": 1,
       "strategy": "version_shift"
     },
