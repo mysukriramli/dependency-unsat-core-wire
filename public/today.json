@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "generated_at_utc": "2026-12-10T18:17:14.931709+00:00",
+  "date": "2026-12-11",
+  "generated_at_utc": "2026-12-11T19:38:58.588228+00:00",
   "conflicts_emitted_count": 2,
   "proofs": [
     {
@@ -19,6 +19,13 @@
         }
       ],
       "remediations": [
+        {
+          "change_package": "botocore",
+          "from_version": "1.34.0",
+          "to_version": "1.44.23",
+          "cost": 1,
+          "strategy": "version_shift"
+        },
         {
           "change_package": "botocore",
           "from_version": "1.34.0",
@@ -44,13 +51,6 @@
           "change_package": "botocore",
           "from_version": "1.34.0",
           "to_version": "1.44.19",
-          "cost": 1,
-          "strategy": "version_shift"
-        },
-        {
-          "change_package": "botocore",
-          "from_version": "1.34.0",
-          "to_version": "1.44.18",
           "cost": 1,
           "strategy": "version_shift"
         }
@@ -110,7 +110,7 @@
         {
           "change_package": "langchain-core",
           "from_version": "0.3.0",
-          "to_version": "1.9.3",
+          "to_version": "1.9.4",
           "cost": 2,
           "strategy": "version_shift"
         }
