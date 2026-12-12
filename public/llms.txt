@@ -1,5 +1,5 @@
 # Dependency UNSAT Core Wire
-> Last Sync: 2026-12-11T19:38:58.588228+00:00 UTC
+> Last Sync: 2026-12-12T18:18:30.987174+00:00 UTC
 > Optimization: Deterministic Minimal Unsatisfiable Subsets (MUS) and remediations for dependency resolution conflicts.
 > Eliminates 20,000 to 100,000 tokens of resolver logs and changelogs per failure.
 
@@ -19,9 +19,9 @@
   - `fastapi==0.95.0` requires `pydantic<2.0.0,>=1.7.4`
   - `langchain-core==0.3.0` requires `pydantic>=2.7.0`
 - **Candidate Remediations**:
+  - Move `fastapi`: `0.95.0` -> `0.168.0` (Cost: 1)
   - Move `fastapi`: `0.95.0` -> `0.167.0` (Cost: 1)
   - Move `fastapi`: `0.95.0` -> `0.166.0` (Cost: 1)
   - Move `fastapi`: `0.95.0` -> `0.165.2` (Cost: 1)
   - Move `fastapi`: `0.95.0` -> `0.165.1` (Cost: 1)
-  - Move `fastapi`: `0.95.0` -> `0.165.0` (Cost: 1)
   - Move `langchain-core`: `0.3.0` -> `1.9.4` (Cost: 2)

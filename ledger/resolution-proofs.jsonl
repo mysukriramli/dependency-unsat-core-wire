@@ -92,3 +92,5 @@
 {"commit_id": 80, "timestamp_utc": "2026-12-10T18:17:14.931709+00:00", "operation": "EMIT_UNSAT_CORE", "proof_hash": "d331191bdd353d7416347d4e2d17ee054299cc140b2651621baa5fc6f76258de", "target_dependency": "pydantic", "core_size": 2}
 {"commit_id": 81, "timestamp_utc": "2026-12-11T19:38:58.588228+00:00", "operation": "EMIT_UNSAT_CORE", "proof_hash": "7b9a22d6b30f09bedd653aae66dd4a8b15c180b765956afb75ba8331e41b64b7", "target_dependency": "urllib3", "core_size": 2}
 {"commit_id": 82, "timestamp_utc": "2026-12-11T19:38:58.588228+00:00", "operation": "EMIT_UNSAT_CORE", "proof_hash": "d331191bdd353d7416347d4e2d17ee054299cc140b2651621baa5fc6f76258de", "target_dependency": "pydantic", "core_size": 2}
+{"commit_id": 83, "timestamp_utc": "2026-12-12T18:18:30.987174+00:00", "operation": "EMIT_UNSAT_CORE", "proof_hash": "7b9a22d6b30f09bedd653aae66dd4a8b15c180b765956afb75ba8331e41b64b7", "target_dependency": "urllib3", "core_size": 2}
+{"commit_id": 84, "timestamp_utc": "2026-12-12T18:18:30.987174+00:00", "operation": "EMIT_UNSAT_CORE", "proof_hash": "d331191bdd353d7416347d4e2d17ee054299cc140b2651621baa5fc6f76258de", "target_dependency": "pydantic", "core_size": 2}
