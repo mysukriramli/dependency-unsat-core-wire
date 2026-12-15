@@ -1,0 +1,41 @@
+{
+  "proof_hash": "6b11405da45eaf7364207979d712a6ca3dbd17c072db02bd73de8ca28d236fc7",
+  "target_dependency": "urllib3",
+  "remediations": [
+    {
+      "change_package": "botocore",
+      "from_version": "1.34.0",
+      "to_version": "1.45.1",
+      "cost": 1,
+      "strategy": "version_shift"
+    },
+    {
+      "change_package": "botocore",
+      "from_version": "1.34.0",
+      "to_version": "1.45.0",
+      "cost": 1,
+      "strategy": "version_shift"
+    },
+    {
+      "change_package": "botocore",
+      "from_version": "1.34.0",
+      "to_version": "1.44.23",
+      "cost": 1,
+      "strategy": "version_shift"
+    },
+    {
+      "change_package": "botocore",
+      "from_version": "1.34.0",
+      "to_version": "1.44.22",
+      "cost": 1,
+      "strategy": "version_shift"
+    },
+    {
+      "change_package": "botocore",
+      "from_version": "1.34.0",
+      "to_version": "1.44.21",
+      "cost": 1,
+      "strategy": "version_shift"
+    }
+  ]
+}
