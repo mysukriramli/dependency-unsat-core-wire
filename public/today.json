@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-25",
-  "generated_at_utc": "2026-12-25T10:38:12.906983+00:00",
+  "date": "2026-12-26",
+  "generated_at_utc": "2026-12-26T10:04:18.826365+00:00",
   "conflicts_emitted_count": 2,
   "proofs": [
     {
@@ -75,6 +75,13 @@
         {
           "change_package": "fastapi",
           "from_version": "0.95.0",
+          "to_version": "0.168.5",
+          "cost": 1,
+          "strategy": "version_shift"
+        },
+        {
+          "change_package": "fastapi",
+          "from_version": "0.95.0",
           "to_version": "0.168.4",
           "cost": 1,
           "strategy": "version_shift"
@@ -97,13 +104,6 @@
           "change_package": "fastapi",
           "from_version": "0.95.0",
           "to_version": "0.168.1",
-          "cost": 1,
-          "strategy": "version_shift"
-        },
-        {
-          "change_package": "fastapi",
-          "from_version": "0.95.0",
-          "to_version": "0.168.0",
           "cost": 1,
           "strategy": "version_shift"
         },
