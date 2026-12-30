@@ -5,6 +5,27 @@
     {
       "change_package": "fastapi",
       "from_version": "0.95.0",
+      "to_version": "0.170.5",
+      "cost": 1,
+      "strategy": "version_shift"
+    },
+    {
+      "change_package": "fastapi",
+      "from_version": "0.95.0",
+      "to_version": "0.170.4",
+      "cost": 1,
+      "strategy": "version_shift"
+    },
+    {
+      "change_package": "fastapi",
+      "from_version": "0.95.0",
+      "to_version": "0.170.3",
+      "cost": 1,
+      "strategy": "version_shift"
+    },
+    {
+      "change_package": "fastapi",
+      "from_version": "0.95.0",
       "to_version": "0.170.2",
       "cost": 1,
       "strategy": "version_shift"
@@ -13,27 +34,6 @@
       "change_package": "fastapi",
       "from_version": "0.95.0",
       "to_version": "0.170.1",
-      "cost": 1,
-      "strategy": "version_shift"
-    },
-    {
-      "change_package": "fastapi",
-      "from_version": "0.95.0",
-      "to_version": "0.170.0",
-      "cost": 1,
-      "strategy": "version_shift"
-    },
-    {
-      "change_package": "fastapi",
-      "from_version": "0.95.0",
-      "to_version": "0.169.1",
-      "cost": 1,
-      "strategy": "version_shift"
-    },
-    {
-      "change_package": "fastapi",
-      "from_version": "0.95.0",
-      "to_version": "0.169.0",
       "cost": 1,
       "strategy": "version_shift"
     },
